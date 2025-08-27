@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+
+# Virtual environment
+venv/
+env/
+ENV/
+*.env
+
+# IDEs
+.vscode/
+.idea/
+
+# MySQL dump or local data
+*.sql
+*.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Node / frontend (if you use npm)
+node_modules/
+
+# Others
+*.bak
+*.swp

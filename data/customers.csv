@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,city
+1,John,Doe,john.doe1@example.com,New York
+2,Jane,Smith,jane.smith2@example.com,Los Angeles
+3,Bob,Johnson,bob.johnson3@example.com,Chicago
+4,Alice,Williams,alice.williams4@example.com,Houston
+5,Michael,Brown,michael.brown5@example.com,Phoenix
+6,Emily,Jones,emily.jones6@example.com,Philadelphia
+7,David,Miller,david.miller7@example.com,San Antonio
+8,Sarah,Davis,sarah.davis8@example.com,San Diego
+9,Chris,Garcia,chris.garcia9@example.com,Dallas
+10,Amanda,Martinez,amanda.martinez10@example.com,San Jose
+11,Joshua,Rodriguez,joshua.rodriguez11@example.com,Austin
+12,Olivia,Hernandez,olivia.hernandez12@example.com,Jacksonville
+13,Daniel,Lopez,daniel.lopez13@example.com,Fort Worth
+14,Emma,Gonzalez,emma.gonzalez14@example.com,Columbus
+15,Andrew,Wilson,andrew.wilson15@example.com,Charlotte
+16,Sophia,Anderson,sophia.anderson16@example.com,San Francisco
+17,Matthew,Thomas,matthew.thomas17@example.com,Indianapolis
+18,Madison,Taylor,madison.taylor18@example.com,Seattle
+19,Anthony,Moore,anthony.moore19@example.com,Denver
+20,Abigail,Jackson,abigail.jackson20@example.com,Washington
+21,Joseph,Martin,joseph.martin21@example.com,Boston
+22,Isabella,Lee,isabella.lee22@example.com,El Paso
+23,Christopher,Perez,christopher.perez23@example.com,Nashville
+24,Mia,Thompson,mia.thompson24@example.com,Detroit
+25,Joshua,White,joshua.white25@example.com,Oklahoma City
+26,Charlotte,Harris,charlotte.harris26@example.com,Portland
+27,Alexander,Sanchez,alexander.sanchez27@example.com,Las Vegas
+28,Amelia,Clark,amelia.clark28@example.com,Louisville
+29,Ryan,Lewis,ryan.lewis29@example.com,Baltimore
+30,Evelyn,Robinson,evelyn.robinson30@example.com,Milwaukee
+31,Nicholas,Walker,nicholas.walker31@example.com,Albuquerque
+32,Abigail,Hall,abigail.hall32@example.com,Tucson
+33,Tyler,Allen,tyler.allen33@example.com,Fresno
+34,Chloe,Young,chloe.young34@example.com,Sacramento
+35,Brian,Hernandez,brian.hernandez35@example.com,Kansas City
+36,Samantha,King,samantha.king36@example.com,Long Beach
+37,Justin,Wright,justin.wright37@example.com,Mesa
+38,Grace,Scott,grace.scott38@example.com,Atlanta
+39,Brandon,Green,brandon.green39@example.com,Colorado Springs
+40,Lily,Baker,lily.baker40@example.com,Raleigh
+41,Kevin,Adams,kevin.adams41@example.com,Miami
+42,Natalie,Nelson,natalie.nelson42@example.com,Virginia Beach
+43,Eric,Hill,eric.hill43@example.com,Omaha
+44,Sofia,Ramirez,sofia.ramirez44@example.com,Oakland
+45,Adam,Campbell,adam.campbell45@example.com,Minneapolis
+46,Lillian,Mitchell,lillian.mitchell46@example.com,Tulsa
+47,Sean,Roberts,sean.roberts47@example.com,Arlington
+48,Avery,Carter,avery.carter48@example.com,New Orleans
+49,Patrick,Phillips,patrick.phillips49@example.com,Wichita
+50,Ella,Parker,ella.parker50@example.com,Cleveland
+51,Mark,Evans,mark.evans51@example.com,Tampa
+52,Hannah,Edwards,hannah.edwards52@example.com,Aurora
+53,Jason,Collins,jason.collins53@example.com,Honolulu
+54,Maya,Stewart,maya.stewart54@example.com,Santa Ana
+55,Justin,Morris,justin.morris55@example.com,Riverside
+56,Savannah,Rogers,savannah.rogers56@example.com,Corpus Christi
+57,Christian,Reed,christian.reed57@example.com,Lexington
+58,Brooklyn,Cook,brooklyn.cook58@example.com,Stockton
+59,Nathan,Morgan,nathan.morgan59@example.com,Henderson
+60,Victoria,Bell,victoria.bell60@example.com,St. Paul
+61,Eric,Murphy,eric.murphy61@example.com,St. Louis
+62,Layla,Bailey,layla.bailey62@example.com,Cincinnati
+63,Adam,Rivera,adam.rivera63@example.com,Pittsburgh
+64,Scarlett,Cooper,scarlett.cooper64@example.com,Greensboro
+65,Jonathan,Richardson,jonathan.richardson65@example.com,Anchorage
+66,Ella,Cox,ella.cox66@example.com,Plano
+67,Ryan,Howard,ryan.howard67@example.com,Lincoln
+68,Hazel,Ward,hazel.ward68@example.com,Orlando
+69,Alexander,Flores,alexander.flores69@example.com,Irvine
+70,Layla,Long,layla.long70@example.com,Newark
+71,Anthony,Brooks,anthony.brooks71@example.com,Buffalo
+72,Madison,Diaz,madison.diaz72@example.com,Jersey City
+73,Daniel,Hughes,daniel.hughes73@example.com,Chula Vista
+74,Lily,Price,lily.price74@example.com,Fort Wayne
+75,Joshua,Alvarez,joshuah.alvarez75@example.com,Glendale
+76,Victoria,Castillo,victoria.castillo76@example.com,Hialeah
+77,Matthew,Sanders,matthew.sanders77@example.com,Garland
+78,Sophia,Patel,sophia.patel78@example.com,Reno
+79,David,Morgan,david.morgan79@example.com,Chandler
+80,Abigail,Barnes,abigail.barnes80@example.com,North Las Vegas
+81,John,Ross,john.ross81@example.com,Laredo
+82,Olivia,Henderson,olivia.henderson82@example.com,Lubbock
+83,Christopher,Henry,christopher.henry83@example.com,Scottsdale
+84,Amelia,Ford,amelia.ford84@example.com,Glendale
+85,Ryan,Hamilton,ryan.hamilton85@example.com,Baton Rouge
+86,Emma,Graham,emma.graham86@example.com,Norfolk
+87,Joshua,Sullivan,joshuah.sullivan87@example.com,Chesapeake
+88,Mia,Wallace,mia.wallace88@example.com,Garland
+89,Andrew,Woods,andrew.woods89@example.com,Irving
+90,Charlotte,Cole,charlotte.cole90@example.com,Hialeah
+91,Joseph,West,joseph.west91@example.com,Fremont
+92,Sophia,Jenkins,sophia.jenkins92@example.com,Birmingham
+93,Daniel,Perry,daniel.perry93@example.com,Rochester
+94,Isabella,Butler,isabella.butler94@example.com,San Bernardino
+95,Anthony,Bailey,anthony.bailey95@example.com,Spokane
+96,Abigail,Brooks,abigail.brooks96@example.com,Modesto
+97,Matthew,Kelly,matthew.kelly97@example.com,Fontana
+98,Emily,Hughes,emily.hughes98@example.com,Des Moines
+99,Christopher,Price,christopher.price99@example.com,Moreno Valley
+100,Emma,Bennett,emma.bennett100@example.com,Shreveport

@@ -1,0 +1,101 @@
+product_id,name,category,price
+1,Wireless Mouse,Electronics,25.99
+2,Keyboard,Electronics,45.50
+3,USB Cable,Electronics,5.99
+4,Laptop Stand,Electronics,30.00
+5,Headphones,Electronics,60.00
+6,Smartphone,Electronics,299.99
+7,HDMI Cable,Electronics,12.50
+8,Webcam,Electronics,50.00
+9,Monitor,Electronics,150.00
+10,Charger,Electronics,20.00
+11,Notebook,Books,5.00
+12,Novel,Books,12.50
+13,Science Textbook,Books,45.00
+14,Comic Book,Books,8.99
+15,Dictionary,Books,20.00
+16,Jeans,Clothing,40.00
+17,T-Shirt,Clothing,15.00
+18,Hoodie,Clothing,35.00
+19,Jacket,Clothing,60.00
+20,Socks,Clothing,5.00
+21,Coffee Maker,Home,70.00
+22,Vacuum Cleaner,Home,120.00
+23,Blender,Home,45.00
+24,Cushion,Home,15.00
+25,Lamp,Home,25.00
+26,Running Shoes,Sports,60.00
+27,Yoga Mat,Sports,20.00
+28,Dumbbell,Sports,35.00
+29,Treadmill,Sports,300.00
+30,Basketball,Sports,25.00
+31,Smart Watch,Electronics,120.00
+32,Tablet,Electronics,200.00
+33,External Hard Drive,Electronics,80.00
+34,Speakers,Electronics,55.00
+35,Microphone,Electronics,70.00
+36,Router,Electronics,65.00
+37,Graphic Novel,Books,15.00
+38,Encyclopedia,Books,50.00
+39,Planner,Books,10.00
+40,Children's Book,Books,7.00
+41,Cap,Clothing,10.00
+42,Belt,Clothing,15.00
+43,Sneakers,Clothing,50.00
+44,Sports Jacket,Clothing,70.00
+45,Scarf,Clothing,12.00
+46,Desk Chair,Home,90.00
+47,Bookshelf,Home,150.00
+48,Table,Home,200.00
+49,Coffee Table,Home,100.00
+50,Kitchen Knife,Home,25.00
+51,Badminton Racket,Sports,30.00
+52,Football,Sports,20.00
+53,Skipping Rope,Sports,10.00
+54,Helmet,Sports,35.00
+55,Water Bottle,Sports,12.00
+56,Digital Camera,Electronics,250.00
+57,Memory Card,Electronics,15.00
+58,Power Bank,Electronics,30.00
+59,Laptop Bag,Electronics,40.00
+60,Mouse Pad,Electronics,10.00
+61,History Book,Books,30.00
+62,Math Textbook,Books,40.00
+63,Novel Series,Books,25.00
+64,Art Book,Books,35.00
+65,Grammar Book,Books,20.00
+66,Polo Shirt,Clothing,25.00
+67,Summer Dress,Clothing,45.00
+68,Winter Coat,Clothing,80.00
+69,Gloves,Clothing,12.00
+70,Sandals,Clothing,18.00
+71,Air Fryer,Home,100.00
+72,Toaster,Home,30.00
+73,Iron,Home,25.00
+74,Mattress,Home,200.00
+75,Vacuum Bags,Home,15.00
+76,Jump Rope,Sports,12.00
+77,Exercise Bike,Sports,250.00
+78,Yoga Ball,Sports,30.00
+79,Sports Gloves,Sports,20.00
+80,Sports Shoes,Sports,60.00
+81,Laptop,Electronics,500.00
+82,Printer,Electronics,120.00
+83,Scanner,Electronics,80.00
+84,Projector,Electronics,300.00
+85,HD Monitor,Electronics,180.00
+86,Biography Book,Books,20.00
+87,Fiction Novel,Books,15.00
+88,Travel Guide,Books,25.00
+89,Cookbook,Books,30.00
+90,Dictionary Set,Books,40.00
+91,Sports Cap,Clothing,10.00
+92,Hiking Boots,Clothing,80.00
+93,Sports Shorts,Clothing,20.00
+94,Sweatshirt,Clothing,35.00
+95,Leggings,Clothing,25.00
+96,Desk Lamp,Home,20.00
+97,Curtains,Home,50.00
+98,Wall Clock,Home,30.00
+99,Cookware Set,Home,100.00
+100,Smart Watch,Electronics,120.00

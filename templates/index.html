@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Analytics Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+
+</head>
+<body>
+    <h1>E-commerce Analytics Dashboard</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h2>Total Products</h2>
+            <p>{{ counts.total_products }}</p>
+        </div>
+        <div class="card">
+            <h2>Total Customers</h2>
+            <p>{{ counts.total_customers }}</p>
+        </div>
+        <div class="card">
+            <h2>Total Orders</h2>
+            <p>{{ counts.total_orders }}</p>
+        </div>
+        <div class="card">
+            <h2>Total Payments</h2>
+            <p>{{ counts.total_payments }}</p>
+        </div>
+    </div>
+
+    <h2>Orders per Product</h2>
+    <canvas id="ordersProductChart" width="1200" height="500"></canvas>
+
+    <h2>Payments per Month</h2>
+    <canvas id="paymentsMonthChart" width="1200" height="500"></canvas>
+
+    <h2>Orders by Category</h2>
+    <canvas id="ordersCategoryChart" width="1200" height="500"></canvas>
+
+    <script>
+    const ordersPerProduct = {{ charts.orders_per_product | default([]) | tojson }};
+    const paymentsPerMonth = {{ charts.payments_per_month | default([]) | tojson }};
+    const ordersByCategory = {{ charts.orders_by_category | default([]) | tojson }};
+
+    // Orders per Product - Bar Chart
+    new Chart(document.getElementById("ordersProductChart"), {
+        type: 'bar',
+        data: {
+            labels: ordersPerProduct.map(o => o.product),
+            datasets: [{
+                label: 'Total Orders',
+                data: ordersPerProduct.map(o => o.total_orders),
+                backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                borderColor: 'rgba(54, 162, 235, 1)',
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                title: {
+                    display: true,
+                    text: 'Orders per Product',
+                    font: { size: 22 }
+                },
+                legend: {
+                    display: true,
+                    position: 'top'
+                },
+                tooltip: {
+                    enabled: true,
+                    callbacks: {
+                        label: function(context) {
+                            return `Orders: ${context.raw}`;
+                        }
+                    }
+                }
+            },
+            scales: {
+                x: { ticks: { font: { size: 14 } } },
+                y: { beginAtZero: true, ticks: { font: { size: 14 } } }
+            }
+        }
+    });
+
+    // Payments per Month - Line Chart
+new Chart(document.getElementById("paymentsMonthChart"), {
+    type: 'line',
+    data: {
+        labels: paymentsPerMonth.map(p => p.month),
+        datasets: [{
+            label: 'Payments in 2025',
+            data: paymentsPerMonth.map(p => Number(p.total)), // ensure numbers
+            borderColor: 'rgba(75, 192, 192, 1)',
+            backgroundColor: 'rgba(75, 192, 192, 0.2)',
+            fill: true,
+            tension: 0.3,
+            pointRadius: 5,
+            pointHoverRadius: 7
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+            title: {
+                display: true,
+                text: 'Payments per Month (2025)',
+                font: { size: 22 }
+            },
+            legend: {
+                display: true,
+                position: 'top',
+                labels: { font: { size: 14 } }
+            },
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+                        return '₹ ' + context.raw.toLocaleString(); // formatted tooltip
+                    }
+                }
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                title: {
+                    display: true,
+                    text: 'Amount (₹)'
+                }
+            },
+            x: {
+                title: {
+                    display: true,
+                    text: 'Month'
+                }
+            }
+        }
+    }
+});
+
+    // Orders by Category - Pie Chart
+    new Chart(document.getElementById("ordersCategoryChart"), {
+        type: 'pie',
+        data: {
+            labels: ordersByCategory.map(c => c.category),
+            datasets: [{
+                data: ordersByCategory.map(c => c.total_orders),
+                backgroundColor: [
+                    '#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF',
+                    '#FF9F40', '#C9CBCF', '#8AFF33', '#FF33B5', '#33FFD7'
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                title: {
+                    display: true,
+                    text: 'Orders by Category',
+                    font: { size: 22 }
+                },
+                legend: {
+                    display: true,
+                    position: 'right',
+                    labels: { font: { size: 14 } }
+                },
+                tooltip: { enabled: true }
+            }
+        }
+    });
+    </script>
+</body>
+</html>
